@@ -128,6 +128,12 @@ public abstract class AbstractMessageBoxParams
     /// Style classes added to messagebox view
     /// </summary>
     public IEnumerable<string>? Classes { get; set; }
+
+    /// <summary>
+    /// Reading order of the messagebox content, such as right-to-left for Arabic or Hebrew.
+    /// When null, a window reads left to right and a popup follows its owner.
+    /// </summary>
+    public FlowDirection? FlowDirection { get; set; }
 }
 
 public class HyperLinkParams
