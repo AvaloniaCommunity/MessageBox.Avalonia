@@ -29,6 +29,12 @@ public class MsBox<V, VM, T> : IMsBox<T> where V : UserControl, IFullApi<T>, ISe
             {
                 _view.Classes.Add(cls);
             }
+
+            // Applied to the content so that both windows and popups use it, while null keeps a popup's inherited direction.
+            if (abv.FlowDirection is { } direction)
+            {
+                _view.FlowDirection = direction;
+            }
         }
     }
 

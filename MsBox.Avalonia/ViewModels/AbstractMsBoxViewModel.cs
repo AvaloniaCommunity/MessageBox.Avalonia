@@ -56,6 +56,7 @@ public abstract class AbstractMsBoxViewModel : INotifyPropertyChanged, IInput
         Background = @params.Background;
         Position = @params.Position;
         Classes = @params.Classes?.ToArray() ?? [];
+        FlowDirection = @params.FlowDirection;
 
         if (@params.HyperLinkParams != null)
         {
@@ -104,6 +105,7 @@ public abstract class AbstractMsBoxViewModel : INotifyPropertyChanged, IInput
     public IBrush? Background { get; }
     public PixelPoint? Position { get; }
     public IReadOnlyList<string> Classes { get; }
+    public FlowDirection? FlowDirection { get; }
 
     #region Hyperlink properties
     public abstract RelayCommand HyperLinkCommand { get; set; }
